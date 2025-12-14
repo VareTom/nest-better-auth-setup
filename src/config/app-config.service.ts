@@ -21,4 +21,12 @@ export class AppConfigService {
   get nodeEnv(): string {
     return this.configService.get('NODE_ENV', { infer: true })
   }
+
+  get secret(): string {
+    return this.configService.get('SECRET', { infer: true })
+  }
+
+  get betterAuthUrl(): string {
+    return this.configService.get('BETTER_AUTH_URL', { infer: true })
+  }
 }

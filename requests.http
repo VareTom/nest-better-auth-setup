@@ -1,0 +1,14 @@
+### GET request to example server
+GET http://localhost:3100/
+
+###
+
+### Sign up with email
+POST http://localhost:3100/api/auth/sign-up/email
+Content-Type: application/json
+
+{
+  "email": "user@example.com",
+  "password": "SecurePassword123!",
+  "name": "John Doe"
+}

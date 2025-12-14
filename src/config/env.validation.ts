@@ -7,6 +7,8 @@ const envSchema = z.object({
     .transform((port: string) => parseInt(port, 10))
     .default(3100),
   DATABASE_URL: z.string().min(1, 'DATABASE_URL is required'),
+  SECRET: z.string().min(1, 'SECRET is required'),
+  BETTER_AUTH_URL: z.string().min(1, 'BETTER_AUTH_URL is required'),
 })
 
 export type EnvConfig = z.infer<typeof envSchema>
